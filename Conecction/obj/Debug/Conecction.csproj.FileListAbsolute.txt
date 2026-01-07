@@ -1,6 +1,0 @@
-D:\salvar\Documentos\code\Curso C# - Nivel 2\TPFinalNivel2_Orellana\Conecction\bin\Debug\Conecction.dll
-D:\salvar\Documentos\code\Curso C# - Nivel 2\TPFinalNivel2_Orellana\Conecction\bin\Debug\Conecction.pdb
-D:\salvar\Documentos\code\Curso C# - Nivel 2\TPFinalNivel2_Orellana\Conecction\obj\Debug\Conecction.csproj.AssemblyReference.cache
-D:\salvar\Documentos\code\Curso C# - Nivel 2\TPFinalNivel2_Orellana\Conecction\obj\Debug\Conecction.csproj.CoreCompileInputs.cache
-D:\salvar\Documentos\code\Curso C# - Nivel 2\TPFinalNivel2_Orellana\Conecction\obj\Debug\Conecction.dll
-D:\salvar\Documentos\code\Curso C# - Nivel 2\TPFinalNivel2_Orellana\Conecction\obj\Debug\Conecction.pdb
